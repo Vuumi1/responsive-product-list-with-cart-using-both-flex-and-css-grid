@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <link rel="stylesheet" href="style/normalize.css">
+  <link rel="stylesheet" href="style/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="overlay">
+  <div class="container">
+    <div class="popup">
+      <img class="true" src="assets/images/icon-order-confirmed.svg" alt="">
+      <div class="order-confirm-text">
+        <h1>Order Confirmed</h1>
+        <p>We hope you enjoy your food!</p>
+      </div>
+
+        <div class="ordered-items">
+
+
+        </div>
+    </div>
+  </div>
+</div>
+
+<div class="container main">
+  <div class="products">
+    <h1>Desserts</h1>
+
+    <div class="grid">
+      <!-- The entire .item div has been deleted here -->
+    </div>
+
+  </div>
+
+  <div class="cart">
+    <h2>Your Cart (0)</h2>
+    <div class="cart-list empty">
+      <img class="empty-fill" src="assets/images/illustration-empty-cart.svg" alt="">
+      <p class="empty-fill">Your added items will appear here</p>
+
+      <div class="added-items">
+
+      </div>
+      <div class="order-info">
+        <div class="total-price">
+          <p class="total-cart-text">Order total</p>
+          <p class="total-cart-number">0</p>
+        </div>
+        <div class="carbon">
+          <img src="assets/images/icon-carbon-neutral.svg" alt="">
+          <p>This is a <span>carbon-neutral</span> delivery</p>
+        </div>
+
+        <div class="confirm-button">Confirm Order</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</body>
+
+
+
+<script src="Products.js"></script>
+</html>
